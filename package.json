@@ -1,0 +1,43 @@
+{
+  "name": "speakql-mcp",
+  "version": "0.1.0",
+  "description": "Talk to your PostgreSQL database in plain language, from any MCP client (Claude Desktop, Cursor, Claude Code). Natural language -> safe, read-only SQL.",
+  "type": "module",
+  "bin": {
+    "speakql-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postgresql",
+    "natural-language",
+    "text-to-sql",
+    "claude",
+    "anthropic"
+  ],
+  "author": "João Vitor Dadas",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.109.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "postgres": "^3.4.8",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.3"
+  }
+}
